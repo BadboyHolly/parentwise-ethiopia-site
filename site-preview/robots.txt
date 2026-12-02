@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /founder/
-Disallow: /founder-preview/
+
+Sitemap: https://parentwiseethiopia.com/sitemap.xml

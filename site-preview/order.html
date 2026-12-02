@@ -1,4 +1,4 @@
-<!doctype html><html lang="am"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'self'; base-uri 'self'; object-src 'none'"><style id="pw-font">@font-face{font-family:ParentWise;src:url("assets/fonts/inter-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+<!doctype html><html lang="am"><head><meta charset="utf-8"><script id="pw-visit-keep">(function(){if(navigator.doNotTrack==="1"||navigator.globalPrivacyControl===true)return;var K="pw_visit",H=72e5;try{var s=sessionStorage,l=localStorage;if(!s.getItem("pw_sid")){var v=JSON.parse(l.getItem(K)||"null");if(v&&v.d&&Date.now()-v.t<H)for(var k in v.d)if(k.indexOf("pw_")===0)s.setItem(k,v.d[k])}var keep=function(){try{var d={};for(var i=0;i<s.length;i++){var k=s.key(i);if(k.indexOf("pw_")===0)d[k]=s.getItem(k)}if(d.pw_sid)l.setItem(K,JSON.stringify({t:Date.now(),d:d}))}catch(e){}};addEventListener("pagehide",keep);document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")keep()});addEventListener("load",function(){setTimeout(keep,3000)})}catch(e){}})();</script><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://admin.parentwiseethiopia.com https://www.facebook.com https://connect.facebook.net; form-action 'self' https://www.facebook.com; frame-src https://www.facebook.com; base-uri 'self'; object-src 'none'"><meta name="pw-events-endpoint" content="https://admin.parentwiseethiopia.com/api/v1/analytics/events"><style id="pw-font">@font-face{font-family:ParentWise;src:url("assets/fonts/inter-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:ParentWise;src:url("assets/fonts/inter-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:ParentWise;src:url("assets/fonts/inter-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:ParentWise;src:url("assets/fonts/inter-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -18,7 +18,7 @@ button,input{font:inherit}button{cursor:pointer}:focus-visible,a:focus-visible{o
 .brand img{max-width:152px;max-height:64px;object-fit:contain;display:block}
 .brand a.help{color:#f5f2e8;text-decoration:none;font:700 13px ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif}
 .top{background:radial-gradient(circle at 100% 0%,rgba(169,82,100,.27),transparent 46%),linear-gradient(115deg,var(--deep),#20503a);padding:25px 0 46px;color:white}
-.eyebrow{font:700 10px ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;letter-spacing:.1em;color:#ead0cf;margin:0 0 8px}.top h1{font-size:27px;line-height:1.3;margin:0 0 5px;font-weight:800}
+.eyebrow{font:700 10px ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;letter-spacing:.1em;color:#ead0cf;margin:0 0 8px}.top .checkout-title{font-size:27px;line-height:1.3;margin:0 0 5px;font-weight:800}
 .top p{font-size:13px;margin:0 0 12px;color:#dde8de}
 .price{display:inline-flex;gap:9px;align-items:baseline;background:#ffffff16;border:1px solid #ffffff47;border-radius:9px;padding:6px 10px}
 .price b{font-size:21px}.price small{font-size:13px;color:#dce6dc}
@@ -75,7 +75,7 @@ hr{border:0;border-top:1px solid var(--line);margin:21px 0}
 .top{position:relative;isolation:isolate;overflow:hidden;padding:28px 0 68px;background:radial-gradient(ellipse at 100% 5%,#934e5d55,transparent 45%),linear-gradient(115deg,#103825,#24543c)}
 .top:before{content:"";position:absolute;inset:-60px auto auto -110px;height:230px;width:360px;border:1px solid #ffffff16;border-radius:50%;transform:rotate(-27deg);pointer-events:none}
 .top:after{content:"";position:absolute;right:-100px;bottom:-170px;width:270px;height:270px;border:1px solid #e4c9a12a;border-radius:50%;pointer-events:none}
-.top>.container{position:relative;z-index:1}.eyebrow{font:700 11px/1.4 ParentWise,'Noto Sans Ethiopic',system-ui,sans-serif}.top h1{font-size:clamp(26px,6vw,31px);letter-spacing:-.012em}
+.top>.container{position:relative;z-index:1}.eyebrow{font:700 11px/1.4 ParentWise,'Noto Sans Ethiopic',system-ui,sans-serif}.top .checkout-title{font-size:clamp(26px,6vw,31px);letter-spacing:-.012em}
 .top p{max-width:320px;font-size:13px}.price{padding:8px 13px;background:#ffffff15;border-radius:11px}
 .shell{margin:-45px auto 26px}.panel{padding:22px 20px 20px;background:#fffdfa;border-radius:22px;border:1px solid #e6e7dc;box-shadow:0 24px 66px #10372625,0 2px 12px #22412e12}
 .progress{background:#f5f6f0;border:1px solid #e5e8de;border-radius:12px;padding:12px 10px;margin-bottom:22px;gap:4px;color:#718476}
@@ -517,11 +517,27 @@ body:has(#payment-section:not([hidden])) #label-details em,body:has(#telegram-se
 body,button,input,select,textarea{font-family:ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif}
 body{line-height:1.8}
 p,li{letter-spacing:.01em}
-button,input,select,textarea{font-synthesis:none}</style></head><body>
+button,input,select,textarea{font-synthesis:none}</style>
+<meta name="description" content="ትዕዛዝዎን ያጠናቅቁ | ParentWise Ethiopia">
+<link rel="canonical" href="https://parentwiseethiopia.com/order.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ParentWise Ethiopia">
+<meta property="og:locale" content="am_ET">
+<meta property="og:url" content="https://parentwiseethiopia.com/order.html">
+<meta property="og:title" content="ትዕዛዝዎን ያጠናቅቁ | ParentWise Ethiopia">
+<meta property="og:description" content="ትዕዛዝዎን ያጠናቅቁ | ParentWise Ethiopia">
+<meta property="og:image" content="https://parentwiseethiopia.com/assets/og/parentwise-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ትዕዛዝዎን ያጠናቅቁ | ParentWise Ethiopia">
+<meta name="twitter:description" content="ትዕዛዝዎን ያጠናቅቁ | ParentWise Ethiopia">
+<meta name="twitter:image" content="https://parentwiseethiopia.com/assets/og/parentwise-share.jpg">
+</head><body>
 <p class="proof-preview-strip" id="walkthrough-telegram-note" hidden>ይህ ለግምገማ ብቻ ነው፤ ደረሰኝ አይላኩ።</p>
 <header class="pwb-bar"><a class="pwb-logo" href="./" aria-label="ParentWise Ethiopia"><img src="assets/img/page-02.webp" alt="ParentWise Ethiopia" width="900" height="249"></a><a class="pwb-help" href="https://t.me/ParentWiseEthiopia" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l5.5 2L10 19l3-4 4.5 3.5L21 4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>እገዛ</a></header>
 <div class="top"><div class="container"><p class="eyebrow">PARENTWISE ETHIOPIA · CHECKOUT</p>
-<h1>ትዕዛዝዎን ያጠናቅቁ</h1><p>የParentWise ሙሉ ፕሮግራም</p>
+<p class="checkout-title">ትዕዛዝዎን ያጠናቅቁ</p><p>የParentWise ሙሉ ፕሮግራም</p>
 <span class="price"><b>1,500 ETB</b></span></div></div>
 <main class="shell checkout-shell"><div class="panel">
 <div class="progress" aria-label="Checkout steps"><span class="step active" id="label-details"><em>1</em>መረጃ</span><span aria-hidden="true">—</span><span class="step" id="label-payment"><em>2</em>ክፍያ</span><span aria-hidden="true">—</span><span class="step" id="label-telegram"><em>3</em>ማስረጃ ይላኩ</span></div>
@@ -545,7 +561,7 @@ button,input,select,textarea{font-synthesis:none}</style></head><body>
 <div class="customer"><span class="customer-avatar" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="7" r="4"/><path d="M4 22v-4a8 8 0 0 1 16 0v4z"/></svg></span><div><small>የእርስዎ መረጃ</small><strong id="review-customer-name">—</strong><small id="review-customer-phone">—</small></div><button id="change-method" class="back" type="button">Edit</button></div>
 <div class="order-reference" id="payment-order-reference-bar" hidden><small>የትዕዛዝ ቁጥርዎ</small><strong id="payment-visible-order-reference"></strong><button type="button" id="payment-copy-order-reference">Copy Order ID</button><p id="payment-copy-order-reference-status" class="status-clip" role="status" aria-live="polite"></p></div>
 <p class="walkthrough-note" id="edit-order-notice" tabindex="-1" hidden>ትዕዛዝዎ ተመዝግቧል። ድጋሚ ትዕዛዝ እንዳይፈጠር መረጃዎን እዚህ መቀየር አይቻልም። ለማስተካከል <a class="inline-link" href="https://t.me/ParentWiseEthiopia" target="_blank" rel="noopener noreferrer">Telegram ድጋፍ</a> ያነጋግሩ።</p>
-<div class="account"><div class="account-head"><span class="meta-box"><img id="selected-mark" src="assets/telebirr-mark.svg" alt="Selected method"><strong id="selected-method">Telebirr</strong></span><span style="font-size:11px;color:#916142;font-weight:800;letter-spacing:.07em">PAYMENT DETAILS</span></div>
+<div class="account"><div class="account-head"><span class="meta-box"><img id="selected-mark" src="assets/telebirr-mark.svg" alt=""><strong id="selected-method">Telebirr</strong></span><span style="font-size:11px;color:#916142;font-weight:800;letter-spacing:.07em">PAYMENT DETAILS</span></div>
 <div class="amount"><span>ጠቅላላ የሚከፈል</span><b>1,500 ብር</b></div>
 <div class="num-shell"><div class="number-box"><small id="recipient-label">Account number</small><div class="num-row"><strong id="recipient-number">—</strong><button id="copy-recipient" type="button" aria-label="ቁጥሩን ኮፒ ያድርጉ"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="14" rx="2"/><path d="M16 8V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/></svg><span id="copy-account-label">ቁጥሩን ኮፒ ያድርጉ</span></button></div></div>
 <div class="holder"><span id="holder-label">የተቀባይ ስም</span><strong id="recipient-holder">—</strong></div><p id="copy-status" class="status-clip" role="status" aria-live="polite"></p></div></div>
@@ -561,7 +577,7 @@ button,input,select,textarea{font-synthesis:none}</style></head><body>
 
 <button id="back-payment" class="back" type="button">← ወደ መረጃዎ ይመለሱ</button></section>
 <section id="telegram-section" class="screen" hidden tabindex="-1">
-<h1 id="telegram-title">የክፍያ ማስረጃዎን ይላኩ</h1>
+<h2 id="telegram-title">የክፍያ ማስረጃዎን ይላኩ</h2>
 <p class="sub" id="telegram-sub">የParentWise Telegramን ከፍተው እነዚህን ይላኩልን፦</p>
 <ul class="proof-items" aria-label="በTelegram የሚላኩ መረጃዎች">
 <li role="checkbox" aria-checked="false" tabindex="0"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2z"/></svg><span>ስምዎን</span></li>
@@ -651,13 +667,15 @@ button,input,select,textarea{font-synthesis:none}</style></head><body>
     const bytes=crypto.getRandomValues(new Uint8Array(32));
     return btoa(String.fromCharCode(...bytes)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
   };
+  // Short anonymous code (first 6 characters of the visit id) so a Telegram order can be matched to the ad that brought it.
+  const refCode=()=>{try{const v=(sessionStorage.getItem('pw_sid')||'').replace(/-/g,'').slice(0,6);return /^[0-9a-f]{6}$/.test(v)?v:''}catch(e){return ''}};
   const buildMessage=()=>[
     'ParentWise Ethiopia',
     'ስም: '+data.name,
     'ስልክ ቁጥር: '+data.phone,
     'Payment method: '+(method==='bank'?'CBE':'Telebirr'),
     'Amount: 1,500 ETB'
-  ].join('\n');
+  ].concat(refCode()?['Ref: '+refCode()]:[]).join('\n');
   function verifiedOrder(order,expectedMethod){
     const instr=order?.payment_instructions;
     if(order?.status!=='AWAITING_PAYMENT'||order.amount_etb!==1500||
@@ -710,7 +728,7 @@ button,input,select,textarea{font-synthesis:none}</style></head><body>
     if(!/^(0[97][0-9]{8}|\+251[97][0-9]{8})$/.test(phone)){
       error('እባክዎ በ09፣ በ07 ወይም በ+251 ቅርጸት ትክክለኛ የስልክ ቁጥር ያስገቡ።');$('customer-mobile').focus();return;
     }
-    const requestedMethod=selected();
+    if(window.pwPx)pwPx('Lead');const requestedMethod=selected();
     if(previewOnly){
       // No network, real recipient, order reference, token, or payment confirmation.
       data.name=name;data.phone=phone;data.orderRef='';data.accessToken='';data.number='';data.holder='';
@@ -862,5 +880,52 @@ nds.forEach(function(n){n.addEventListener('click',function(){touched=true;stop(
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function run(){if(reduce||touched||timer)return;var i=0,loops=0;timer=setInterval(function(){i=(i+1)%3;if(i===0)loops++;show(i);if(loops>=2&&i===2){stop()}},2600)}
 if('IntersectionObserver' in window){new IntersectionObserver(function(es,io){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.6){setTimeout(run,1400);io.disconnect()}})},{threshold:[.6]}).observe(f)}
-})();</script><script src="assets/js/pw-track.js" defer></script><style id="pw-pay-a">#payment-order-reference-bar{display:none!important}#payment-section .account{border-radius:24px;padding:16px 16px 18px}#payment-section .account-head>span:last-child{display:none}#payment-section .amount{display:flex;align-items:baseline;justify-content:space-between;margin-top:12px}#payment-section .amount span{font-size:14px;font-weight:600}#payment-section .amount b{font-size:38px;line-height:1;letter-spacing:-.01em}#payment-section .num-row{flex-direction:column;align-items:stretch;gap:10px}#payment-section #recipient-number{font-size:30px;line-height:1.15;letter-spacing:.02em;word-break:normal;white-space:nowrap}#payment-section #copy-recipient{width:100%;min-height:50px;justify-content:center}#payment-section .holder{display:flex;flex-direction:row!important;text-align:left!important;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:rgba(255,255,255,.12);border-radius:14px;padding:10px 12px}#payment-section .holder span{font-size:13px;font-weight:600}#payment-section .holder strong{flex:1;text-align:right;font-size:17px;font-weight:700;color:#fff;line-height:1.3}#payment-section .payment-instructions{margin-top:14px}#paid-action{position:sticky;bottom:10px;z-index:20;min-height:56px;font-size:17px;box-shadow:0 14px 26px -12px rgba(122,46,62,.75),0 0 0 4px #fff}.pw-next{margin-top:12px;background:#fff;border:1px solid #e3d8c6;border-radius:16px}.pw-next>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:0 14px;font-weight:700;font-size:14.5px;color:#1F4D3A;cursor:pointer}.pw-next>summary::-webkit-details-marker{display:none}.pw-next>summary:after{content:"+";font-size:20px;line-height:1}.pw-next[open]>summary:after{content:"\2212"}.pw-next>.pw-flow,.pw-next>.pw-flow-orig{margin:0;padding:0 12px 12px}</style><style id="pw-verify-promise-style">#telegram-verify-promise{font-size:15px!important;font-weight:600!important;color:#1F4D3A!important;line-height:1.7!important;margin:10px 4px 0!important}</style><style id="pw-checkout-polish2">body.proof-screen .progress{background:#fff!important;padding:16px 8px 6px!important;margin:0!important}body.proof-screen .progress>span[aria-hidden]{font-size:18px!important;position:static!important;align-self:auto!important;margin-top:14px!important;height:auto!important;background:none!important}#telegram-section #telegram-title{display:none!important}#telegram-section .proof-hint{display:none!important}.pw-reassure{margin-top:16px;background:#fff;border:1.5px solid #1F4D3A;border-radius:18px;padding:14px 12px 12px;box-shadow:0 14px 24px -20px rgba(31,77,58,.6)}.pw-reassure .pw-assure{margin:0 0 12px;justify-content:flex-start;gap:10px;font-size:16px;line-height:1.4}.pw-reassure .pw-assure svg{width:28px;height:28px}.pw-reassure .pw-flow{margin:0;padding:12px 0 0;border-top:1px solid #e3d8c6;background:none;box-shadow:none;border-radius:0}</style><style id="pw-card-tight">#payment-section .account{padding:12px 14px 14px!important;margin-top:10px!important;border-radius:18px!important}#payment-section .meta-box img{width:28px!important;height:28px!important}#payment-section .amount{margin-top:8px!important;padding:0 2px 8px!important}#payment-section .amount b{font-size:30px!important;line-height:1.1!important}#payment-section .amount span{font-size:13px!important}#payment-section .number-box{padding:10px 12px 12px!important}#payment-section #recipient-label{font-size:12.5px!important}#payment-section #recipient-number{font-size:24px!important;line-height:1.2!important}#payment-section .num-row{gap:8px!important}#payment-section #copy-recipient{min-height:44px!important;font-size:14.5px!important}#payment-section .holder{margin-top:8px!important;padding:7px 12px!important}#payment-section .holder strong{font-size:16px!important}#payment-section .customer{padding:8px 10px!important}#payment-section .payment-instructions li{margin-bottom:9px!important}</style><style id="pw-dr-mini-style">.pw-dr-mini{margin:14px 0 0;display:grid;grid-template-columns:48px 1fr;gap:2px 12px;align-items:center;background:#fff;border:1px solid #e3d8c6;border-left:4px solid #1F4D3A;border-radius:14px;padding:12px 12px 13px}.pw-dr-mini img{width:48px;height:48px;border-radius:50%;object-fit:cover;grid-row:1;display:block}.pw-dr-mini figcaption b{display:block;font:700 15px/1.3 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#1F4D3A}.pw-dr-mini figcaption small{display:block;margin-top:2px;font:500 12.5px/1.4 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#56645d}.pw-dr-mini blockquote{grid-column:1/-1;margin:8px 0 0;font:600 15px/1.65 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#202928}</style></body>
+})();</script><script src="assets/js/pw-track.js" defer></script><style id="pw-pay-a">#payment-order-reference-bar{display:none!important}#payment-section .account{border-radius:24px;padding:16px 16px 18px}#payment-section .account-head>span:last-child{display:none}#payment-section .amount{display:flex;align-items:baseline;justify-content:space-between;margin-top:12px}#payment-section .amount span{font-size:14px;font-weight:600}#payment-section .amount b{font-size:38px;line-height:1;letter-spacing:-.01em}#payment-section .num-row{flex-direction:column;align-items:stretch;gap:10px}#payment-section #recipient-number{font-size:30px;line-height:1.15;letter-spacing:.02em;word-break:normal;white-space:nowrap}#payment-section #copy-recipient{width:100%;min-height:50px;justify-content:center}#payment-section .holder{display:flex;flex-direction:row!important;text-align:left!important;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;background:rgba(255,255,255,.12);border-radius:14px;padding:10px 12px}#payment-section .holder span{font-size:13px;font-weight:600}#payment-section .holder strong{flex:1;text-align:right;font-size:17px;font-weight:700;color:#fff;line-height:1.3}#payment-section .payment-instructions{margin-top:14px}#paid-action{position:sticky;bottom:10px;z-index:20;min-height:56px;font-size:17px;box-shadow:0 14px 26px -12px rgba(122,46,62,.75),0 0 0 4px #fff}.pw-next{margin-top:12px;background:#fff;border:1px solid #e3d8c6;border-radius:16px}.pw-next>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:0 14px;font-weight:700;font-size:14.5px;color:#1F4D3A;cursor:pointer}.pw-next>summary::-webkit-details-marker{display:none}.pw-next>summary:after{content:"+";font-size:20px;line-height:1}.pw-next[open]>summary:after{content:"\2212"}.pw-next>.pw-flow,.pw-next>.pw-flow-orig{margin:0;padding:0 12px 12px}</style><style id="pw-verify-promise-style">#telegram-verify-promise{font-size:15px!important;font-weight:600!important;color:#1F4D3A!important;line-height:1.7!important;margin:10px 4px 0!important}</style><style id="pw-checkout-polish2">body.proof-screen .progress{background:#fff!important;padding:16px 8px 6px!important;margin:0!important}body.proof-screen .progress>span[aria-hidden]{font-size:18px!important;position:static!important;align-self:auto!important;margin-top:14px!important;height:auto!important;background:none!important}#telegram-section #telegram-title{display:none!important}#telegram-section .proof-hint{display:none!important}.pw-reassure{margin-top:16px;background:#fff;border:1.5px solid #1F4D3A;border-radius:18px;padding:14px 12px 12px;box-shadow:0 14px 24px -20px rgba(31,77,58,.6)}.pw-reassure .pw-assure{margin:0 0 12px;justify-content:flex-start;gap:10px;font-size:16px;line-height:1.4}.pw-reassure .pw-assure svg{width:28px;height:28px}.pw-reassure .pw-flow{margin:0;padding:12px 0 0;border-top:1px solid #e3d8c6;background:none;box-shadow:none;border-radius:0}</style><style id="pw-card-tight">#payment-section .account{padding:12px 14px 14px!important;margin-top:10px!important;border-radius:18px!important}#payment-section .meta-box img{width:28px!important;height:28px!important}#payment-section .amount{margin-top:8px!important;padding:0 2px 8px!important}#payment-section .amount b{font-size:30px!important;line-height:1.1!important}#payment-section .amount span{font-size:13px!important}#payment-section .number-box{padding:10px 12px 12px!important}#payment-section #recipient-label{font-size:12.5px!important}#payment-section #recipient-number{font-size:24px!important;line-height:1.2!important}#payment-section .num-row{gap:8px!important}#payment-section #copy-recipient{min-height:44px!important;font-size:14.5px!important}#payment-section .holder{margin-top:8px!important;padding:7px 12px!important}#payment-section .holder strong{font-size:16px!important}#payment-section .customer{padding:8px 10px!important}#payment-section .payment-instructions li{margin-bottom:9px!important}</style><style id="pw-dr-mini-style">.pw-dr-mini{margin:14px 0 0;display:grid;grid-template-columns:48px 1fr;gap:2px 12px;align-items:center;background:#fff;border:1px solid #e3d8c6;border-left:4px solid #1F4D3A;border-radius:14px;padding:12px 12px 13px}.pw-dr-mini img{width:48px;height:48px;border-radius:50%;object-fit:cover;grid-row:1;display:block}.pw-dr-mini figcaption b{display:block;font:700 15px/1.3 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#1F4D3A}.pw-dr-mini figcaption small{display:block;margin-top:2px;font:500 12.5px/1.4 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#56645d}.pw-dr-mini blockquote{grid-column:1/-1;margin:8px 0 0;font:600 15px/1.65 ParentWise,"Noto Sans Ethiopic",system-ui,sans-serif;color:#202928}</style><script id="pw-meta-pixel">(function(w,d){if(w.fbq||navigator.doNotTrack==="1")return;var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!w._fbq)w._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];fbq("set","autoConfig",false,"2593960844445264");fbq("init","2593960844445264");fbq("track","PageView");function load(){var t=d.createElement("script");t.async=!0;t.src="https://connect.facebook.net/en_US/fbevents.js";var s=d.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s)}if(d.readyState==="complete")setTimeout(load,800);else w.addEventListener("load",function(){setTimeout(load,800)});var m={};function S(k,v){try{if(v===void 0)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){if(v===void 0)return m[k];m[k]=v}}function sid(){var s=S("pw_sid");if(!s||s.length!==36){var c=w.crypto,b=new Uint8Array(16);c.getRandomValues(b);b[6]=b[6]&15|64;b[8]=b[8]&63|128;s=[].map.call(b,function(x){return("0"+x.toString(16)).slice(-2)}).join("").replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,"$1-$2-$3-$4-$5");S("pw_sid",s)}return s}w.pwPx=function(ev){if(S("pw_px_"+ev))return;S("pw_px_"+ev,"1");fbq("track",ev,{},{eventID:ev+"."+sid()})};if(/order(\.html)?$/.test(location.pathname))pwPx("InitiateCheckout");d.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a&&/t\.me\//.test(a.getAttribute("href")||""))pwPx("Contact")},true)})(window,document);</script><script id="pw-lead-capture">(function(){
+var U='https://admin.parentwiseethiopia.com/api/v1/leads',sent={},id='',who='',lastD=null;
+function v(i){var e=document.getElementById(i);return e?e.value.trim():''}
+// Every step is sent with retries and kept for the next visit if the network fails, so a name and phone number is not lost to one bad moment.
+// Old phones without crypto.randomUUID are supported too (they were skipped before, silently).
+function uuid(){try{if(crypto.randomUUID)return crypto.randomUUID()}catch(e){}var b=[],i;for(i=0;i<16;i++)b.push(Math.floor(Math.random()*256));try{var t=new Uint8Array(16);crypto.getRandomValues(t);b=[].slice.call(t)}catch(e){}b[6]=b[6]&15|64;b[8]=b[8]&63|128;var h=b.map(function(x){return('0'+x.toString(16)).slice(-2)}).join('');return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20)}
+var QK='pwLeadQueue';
+function load(){try{return JSON.parse(localStorage.getItem(QK)||'[]')}catch(e){return[]}}
+function save(q){try{localStorage.setItem(QK,JSON.stringify(q.slice(-20)))}catch(e){}}
+function done(b){var q=load().filter(function(x){return JSON.stringify(x)!==JSON.stringify(b)});save(q)}
+function send(b,n){
+  var x=new XMLHttpRequest();x.open('POST',U,true);x.setRequestHeader('Content-Type','text/plain');x.timeout=15000;
+  function fail(){if(n<3)setTimeout(function(){send(b,n+1)},1000*Math.pow(2,n)+Math.floor(Math.random()*500));else{var q=load();q.push(b);save(q)}}
+  x.onload=function(){if(x.status<300||x.status===409||x.status===422||x.status===403)done(b);else fail()};
+  x.onerror=x.ontimeout=fail;
+  try{x.send(JSON.stringify(b))}catch(e){fail()}
+}
+function post(b){send(b,0)}
+function retrySaved(){var q=load();save([]);q.forEach(function(b){send(b,0)})}
+window.addEventListener('online',retrySaved);setTimeout(retrySaved,3000);
+// The first details in this tab use the visit id (pw_sid) as the attempt id, so the admin journey can link this lead to its visit.
+// Another phone number in the same tab gets a fresh id: the server refuses one attempt id for two phones.
+function attempt(p){try{var s=sessionStorage.getItem('pw_sid'),o=sessionStorage.getItem('pw_lead_phone');if(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(s||'')&&(!o||o===p)){sessionStorage.setItem('pw_lead_phone',p);return s}}catch(e){}return uuid()}
+function step(s){
+  try{
+    var n=v('customer-name'),p=v('customer-mobile'),k=n+'|'+p;
+    if(s==='details_submitted'){
+      if(!n||!p)return;
+      if(k!==who){who=k;id=attempt(p);sent={}}
+      if(sent[s])return;sent[s]=1;
+      var m=document.querySelector('input[name="payment"]:checked');
+      lastD={attempt_id:id,step:s,name:n,phone:p,payment_method:m&&m.value==='bank'?'bank':'telebirr'};post(lastD);
+      return;
+    }
+    if(!id||sent[s])return;sent[s]=1;
+    // second chance: if the first save of the name and phone was lost, send it again now (the server ignores a repeat)
+    if(lastD&&(s==='paid_clicked'||s==='telegram_opened'))post(lastD);
+    post({attempt_id:id,step:s});
+  }catch(e){}
+}
+function watch(sec,fn){var e=document.getElementById(sec);if(!e)return;
+  new MutationObserver(function(){if(!e.hidden)fn()}).observe(e,{attributes:true,attributeFilter:['hidden']});
+  if(!e.hidden)fn()}
+function click(i,s){var e=document.getElementById(i);if(e)e.addEventListener('click',function(){step(s)})}
+watch('payment-section',function(){step('details_submitted');step('payment_viewed')});
+watch('telegram-section',function(){step('proof_viewed')});
+click('paid-action','paid_clicked');click('telegram-handoff','telegram_opened');
+})();</script></body>
 </html>
